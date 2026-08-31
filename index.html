@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roop Collection | Designer Wear & Fashion Boutique | Liberty Plaza Gulberg III Lahore</title>
+    <meta name="description" content="Shop trendy Pakistani fashion, unstitched collections, and designer wear at Roop Collection, Shop No. 188-G, Liberty Plaza, Block C2, Gulberg III, Lahore 54000.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Prata&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        roopEmerald: {
+                            DEFAULT: '#0F2C23',
+                            light: '#1B4D3E',
+                            dark: '#081813'
+                        },
+                        roopCoral: {
+                            DEFAULT: '#D96B43',
+                            light: '#E88B67',
+                            dark: '#B04E28'
+                        },
+                        roopGold: {
+                            DEFAULT: '#C5A059',
+                            light: '#E2BF7A',
+                            dark: '#9E7B3B'
+                        },
+                        roopBg: '#FBFBFA'
+                    },
+                    fontFamily: {
+                        serif: ['"Prata"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-emerald-gradient {
+            background: linear-gradient(135deg, rgba(15, 44, 35, 0.94) 0%, rgba(8, 24, 19, 0.92) 100%);
+        }
+        .zoom-hover {
+            transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .zoom-hover:hover {
+            transform: scale(1.08);
+        }
+        .glow-btn {
+            box-shadow: 0 0 20px rgba(197, 160, 89, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-roopBg text-roopEmerald-dark font-sans antialiased selection:bg-roopCoral selection:text-white overflow-x-hidden">
+
+    <div class="bg-roopEmerald text-roopGold text-xs tracking-[0.25em] py-2.5 px-4 text-center font-medium uppercase border-b border-roopGold/20">
+        <span class="inline-block animate-pulse"><i class="fas fa-star mr-2 text-roopGold"></i> Roop Collection | Liberty Plaza, Gulberg III, Lahore | Iconic Designer Hub</span>
+    </div>
+
+    <header class="sticky top-0 z-50 bg-roopBg/95 backdrop-blur-md border-b border-roopEmerald/10 transition-all duration-500 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-12 h-12 rounded-full bg-roopEmerald text-roopGold flex items-center justify-center font-serif font-bold text-xl border border-roopGold/60 group-hover:rotate-6 transition-transform duration-300">
+                    RC
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-serif text-2xl font-bold tracking-wider text-roopEmerald">ROOP</span>
+                    <span class="text-[9px] uppercase tracking-[0.4em] text-roopCoral font-bold -mt-1">Collection Lahore</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-8 font-medium text-xs tracking-[0.2em] uppercase text-roopEmerald-light">
+                <a href="#home" class="hover:text-roopCoral transition-colors duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-roopCoral hover:after:w-full after:transition-all">Home</a>
+                <a href="#collection" class="hover:text-roopCoral transition-colors duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-roopCoral hover:after:w-full after:transition-all">New Arrivals</a>
+                <a href="#heritage" class="hover:text-roopCoral transition-colors duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-roopCoral hover:after:w-full after:transition-all">About Liberty</a>
+                <a href="#location" class="hover:text-roopCoral transition-colors duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-roopCoral hover:after:w-full after:transition-all">Store Location</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <a href="tel:03224425541" class="hidden sm:inline-flex items-center justify-center bg-roopCoral text-white hover:bg-roopCoral-dark text-xs uppercase tracking-widest font-semibold px-6 py-3 transition-all duration-300 rounded-full shadow-lg hover:shadow-roopCoral/40 transform hover:-translate-y-0.5">
+                    <i class="fas fa-phone-alt mr-2 text-roopGold"></i> 0322-4425541
+                </a>
+                <button id="menu-btn" class="md:hidden text-roopEmerald text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-roopBg border-b border-roopEmerald/10 px-6 py-5 space-y-4 shadow-xl">
+            <a href="#home" class="block text-roopEmerald font-medium tracking-wider uppercase py-1">Home</a>
+            <a href="#collection" class="block text-roopEmerald font-medium tracking-wider uppercase py-1">New Arrivals</a>
+            <a href="#heritage" class="block text-roopEmerald font-medium tracking-wider uppercase py-1">About Liberty</a>
+            <a href="#location" class="block text-roopEmerald font-medium tracking-wider uppercase py-1">Store Location</a>
+            <div class="pt-2">
+                <a href="tel:03224425541" class="block text-center bg-roopCoral text-white text-xs uppercase tracking-widest font-semibold py-3 rounded-full shadow-md">
+                    Call: 0322-4425541
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="relative min-h-[90vh] flex items-center bg-roopEmerald text-white overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://i.postimg.cc/ZYc6GnKy/images-(9).jpg" alt="Roop Collection Hero View" class="w-full h-full object-cover object-center opacity-35 scale-105 animate-[pulse_12s_ease-in-out_infinite]">
+            <div class="hero-emerald-gradient absolute inset-0"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 w-full">
+            <div class="max-w-2xl" data-aos="fade-right" data-aos-duration="1200">
+                <span class="inline-flex items-center text-roopGold text-xs uppercase tracking-[0.3em] font-semibold mb-6 px-4 py-1.5 bg-roopEmerald-dark/90 border border-roopGold/40 rounded-full backdrop-blur-md">
+                    <i class="fas fa-map-marker-alt mr-2 text-roopGold"></i> Liberty Plaza, Gulberg III, Lahore
+                </span>
+                <h1 class="font-serif text-4xl sm:text-6xl font-bold tracking-tight leading-tight mb-6 text-white">
+                    Elegance Woven in Every Thread
+                </h1>
+                <p class="text-gray-200 text-base sm:text-lg mb-8 font-light leading-relaxed">
+                    Welcome to <strong>Roop Collection</strong> at Liberty Plaza, Gulberg III. Discover the finest selection of Pakistani festive wear, formal ensembles, and modern ethnic fashion in Lahore.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-5">
+                    <a href="#collection" class="bg-roopGold text-roopEmerald-dark hover:bg-roopGold-light text-center uppercase tracking-widest text-xs font-bold px-8 py-4 transition-all duration-300 rounded-full glow-btn transform hover:-translate-y-1">
+                        Explore Collection
+                    </a>
+                    <a href="#location" class="border border-roopGold/60 hover:border-roopGold text-center text-white hover:text-roopGold uppercase tracking-widest text-xs font-bold px-8 py-4 transition-all duration-300 rounded-full backdrop-blur-sm">
+                        Find Our Shop
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-roopCoral text-white py-10 shadow-lg relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="flex flex-col items-center p-3 transform hover:scale-105 transition-transform duration-300" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center mb-3 border border-white/30">
+                        <i class="fas fa-crown text-roopGold text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold mb-1">Liberty Plaza Hub</h3>
+                    <p class="text-gray-100 text-xs font-light">Shop No. 188-G, Block C2, Gulberg III, Lahore.</p>
+                </div>
+                <div class="flex flex-col items-center p-3 transform hover:scale-105 transition-transform duration-300 border-y md:border-y-0 md:border-x border-white/20" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center mb-3 border border-white/30">
+                        <i class="fas fa-sparkles text-roopGold text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold mb-1">Exclusive Festive Wear</h3>
+                    <p class="text-gray-100 text-xs font-light">Handcrafted embroidery and premium seasonal fabrics.</p>
+                </div>
+                <div class="flex flex-col items-center p-3 transform hover:scale-105 transition-transform duration-300" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center mb-3 border border-white/30">
+                        <i class="fas fa-headset text-roopGold text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold mb-1">Direct Assistance</h3>
+                    <p class="text-gray-100 text-xs font-light">Call or visit us for personalized styling support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="collection" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-20" data-aos="fade-up">
+            <span class="text-roopCoral text-xs font-bold uppercase tracking-[0.4em] block mb-2">Curated Masterpieces</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-roopEmerald mb-4">Roop Signature Collection</h2>
+            <div class="w-20 h-[2px] bg-roopGold mx-auto mb-4"></div>
+            <p class="text-gray-600 text-sm sm:text-base font-light">Browse through our latest arrivals showcasing exquisite Pakistani craftsmanship, vibrant hues, and contemporary cuts.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="bg-white group shadow-md hover:shadow-2xl transition-all duration-700 border border-roopEmerald/10 flex flex-col rounded-2xl overflow-hidden transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+                <div class="relative overflow-hidden aspect-[3/4]">
+                    <img src="https://i.postimg.cc/ZYc6GnKy/images-(9).jpg" alt="Roop Collection Formal Suit 1" class="w-full h-full object-cover object-center zoom-hover">
+                    <span class="absolute top-4 left-4 bg-roopEmerald text-roopGold text-[10px] uppercase font-semibold tracking-widest px-3 py-1 rounded-full shadow-md">Festive Edition</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-roopEmerald mb-1 group-hover:text-roopCoral transition-colors">Embellished Royal Ensemble</h3>
+                        <p class="text-xs text-gray-400 uppercase tracking-widest mb-3">3-Piece Luxury Wear</p>
+                        <p class="text-sm text-gray-600 font-light mb-4">Sophisticated neckline detailing matched with intricate threadwork and elegant dupatta styling.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <span class="font-serif text-sm font-bold text-roopCoral">In-Store at Liberty</span>
+                        <a href="tel:03224425541" class="text-xs uppercase tracking-widest font-bold text-roopEmerald hover:text-roopCoral transition-colors flex items-center">
+                            Inquire <i class="fas fa-arrow-right ml-2 text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white group shadow-md hover:shadow-2xl transition-all duration-700 border border-roopEmerald/10 flex flex-col rounded-2xl overflow-hidden transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+                <div class="relative overflow-hidden aspect-[3/4]">
+                    <img src="https://i.postimg.cc/nLBD0cPh/images-(8).jpg" alt="Roop Collection Suit 2" class="w-full h-full object-cover object-center zoom-hover">
+                    <span class="absolute top-4 left-4 bg-roopEmerald text-roopGold text-[10px] uppercase font-semibold tracking-widest px-3 py-1 rounded-full shadow-md">Semi-Formal Pret</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-roopEmerald mb-1 group-hover:text-roopCoral transition-colors">Pastel Threadwork Kurti</h3>
+                        <p class="text-xs text-gray-400 uppercase tracking-widest mb-3">Daily & Party Wear</p>
+                        <p class="text-sm text-gray-600 font-light mb-4">Charming pastel shade combined with subtle floral patterns designed for modern elegance.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <span class="font-serif text-sm font-bold text-roopCoral">In-Store at Liberty</span>
+                        <a href="tel:03224425541" class="text-xs uppercase tracking-widest font-bold text-roopEmerald hover:text-roopCoral transition-colors flex items-center">
+                            Inquire <i class="fas fa-arrow-right ml-2 text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white group shadow-md hover:shadow-2xl transition-all duration-700 border border-roopEmerald/10 flex flex-col rounded-2xl overflow-hidden transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+                <div class="relative overflow-hidden aspect-[3/4]">
+                    <img src="https://i.postimg.cc/QCxK8gxs/images-(7).jpg" alt="Roop Collection Suit 3" class="w-full h-full object-cover object-center zoom-hover">
+                    <span class="absolute top-4 left-4 bg-roopEmerald text-roopGold text-[10px] uppercase font-semibold tracking-widest px-3 py-1 rounded-full shadow-md">Bridal Trunk Series</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-roopEmerald mb-1 group-hover:text-roopCoral transition-colors">Opulent Designer Masterpiece</h3>
+                        <p class="text-xs text-gray-400 uppercase tracking-widest mb-3">Heavy Festive Series</p>
+                        <p class="text-sm text-gray-600 font-light mb-4">Breathtaking heavy organza and net embroidery curated for unforgettable celebrations.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <span class="font-serif text-sm font-bold text-roopCoral">In-Store at Liberty</span>
+                        <a href="tel:03224425541" class="text-xs uppercase tracking-widest font-bold text-roopEmerald hover:text-roopCoral transition-colors flex items-center">
+                            Inquire <i class="fas fa-arrow-right ml-2 text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="heritage" class="py-24 bg-roopEmerald text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#C5A059_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+                <div data-aos="fade-right">
+                    <span class="text-roopGold text-xs font-semibold uppercase tracking-[0.4em] block mb-2">The Roop Legacy</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-6 text-white leading-tight">Rooted in Liberty Plaza, Styling All of Lahore</h2>
+                    <p class="text-gray-300 font-light leading-relaxed mb-6">
+                        Situated at Shop No. 188-G, Liberty Plaza, Block C2, Gulberg III, <strong>Roop Collection</strong> is a premier destination for fashion lovers across Lahore.
+                    </p>
+                    <p class="text-gray-300 font-light leading-relaxed mb-8">
+                        We pride ourselves on offering exquisite fabric selections, trending color combinations, and warm customer hospitality that keeps our clients returning season after season.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-roopEmerald-dark px-6 py-4 border border-roopGold/30 rounded-xl">
+                            <span class="block font-serif text-2xl text-roopGold font-bold">Gulberg III</span>
+                            <span class="text-xs text-gray-300 uppercase tracking-wider">Liberty Plaza Hub</span>
+                        </div>
+                        <div class="bg-roopEmerald-dark px-6 py-4 border border-roopGold/30 rounded-xl">
+                            <span class="block font-serif text-2xl text-roopGold font-bold">54000</span>
+                            <span class="text-xs text-gray-300 uppercase tracking-wider">Lahore Postal Code</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative" data-aos="fade-left">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-roopGold to-roopCoral rounded-2xl blur-lg opacity-30 animate-pulse"></div>
+                    <img src="https://i.postimg.cc/ZYc6GnKy/images-(9).jpg" alt="Roop Collection Interior View" class="relative w-full h-[480px] object-cover shadow-2xl rounded-2xl border border-roopGold/30">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="py-24 bg-roopBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-roopCoral text-xs font-bold uppercase tracking-[0.4em] block mb-2">Plan Your Visit</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-roopEmerald mb-4">Visit Roop Collection</h2>
+                <div class="w-20 h-[2px] bg-roopGold mx-auto mb-4"></div>
+                <p class="text-gray-600 text-sm sm:text-base font-light">Drop by our shop in Liberty Plaza, Gulberg III, Lahore to explore our complete wedding and seasonal collections.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-white p-8 sm:p-12 shadow-2xl border border-roopEmerald/10 rounded-3xl" data-aos="fade-up">
+                <div class="space-y-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-2xl font-bold text-roopEmerald mb-6">Roop Collection Store</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-roopCoral/10 p-3.5 text-roopCoral text-lg mt-1 rounded-2xl">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-roopEmerald text-sm uppercase tracking-wider">Shop Address</h4>
+                                    <p class="text-gray-600 text-sm mt-1">Shop No. 188-G, Liberty Plaza, Block C2, Gulberg III, Lahore, 54000, Pakistan</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-roopCoral/10 p-3.5 text-roopCoral text-lg mt-1 rounded-2xl">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-roopEmerald text-sm uppercase tracking-wider">Phone / WhatsApp</h4>
+                                    <p class="text-gray-600 text-sm mt-1"><a href="tel:03224425541" class="hover:text-roopCoral transition-colors font-semibold">0322-4425541</a></p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-roopCoral/10 p-3.5 text-roopCoral text-lg mt-1 rounded-2xl">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-roopEmerald text-sm uppercase tracking-wider">Store Hours</h4>
+                                    <p class="text-gray-600 text-sm mt-1">Monday – Saturday: 11:30 AM – 9:30 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 border-t border-gray-100">
+                        <a href="tel:03224425541" class="block w-full text-center bg-roopEmerald hover:bg-roopCoral text-roopGold hover:text-white uppercase tracking-widest text-xs font-bold py-4 transition-all duration-300 rounded-full shadow-lg glow-btn">
+                            <i class="fas fa-phone-alt mr-2"></i> Call 0322-4425541 Now
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative min-h-[380px] bg-gray-100 border border-gray-200 overflow-hidden rounded-2xl shadow-inner">
+                    <iframe 
+                        class="absolute inset-0 w-full h-full border-0"
+                        loading="lazy"
+                        allowfullscreen
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3403.4!2d74.35!3d31.48!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zU2FkZGFyIFRvd24sIExhaG9yZSwgUGFraXN0YW4!5e0!3m2!1sen!2s!4v1650000000000!5m2!1sen!2s"
+                        title="Roop Collection Liberty Plaza Location Map">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-roopEmerald-dark text-white py-14 border-t border-roopGold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between space-y-6 md:space-y-0 text-center md:text-left">
+            <div>
+                <span class="font-serif text-xl font-bold tracking-[0.2em] text-white">ROOP COLLECTION</span>
+                <p class="text-xs text-gray-400 uppercase tracking-widest mt-1">Shop No. 188-G, Liberty Plaza, Block C2, Gulberg III, Lahore 54000</p>
+            </div>
+            <div class="text-xs text-gray-400 space-y-1">
+                <p>© 2026 Roop Collection. All Rights Reserved.</p>
+                <p>Phone: <a href="tel:03224425541" class="text-roopGold font-semibold">0322-4425541</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Mobile Menu Toggle Script
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
